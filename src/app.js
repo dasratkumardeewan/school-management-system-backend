@@ -28,4 +28,8 @@ app.use(
 app.use(express.static("public"));
 app.use(CookieParser());
 
+app.get("/api/v1/message", (req, res) => {
+  res.json({ message: "hello from sys" });
+});
+
 export default app;
